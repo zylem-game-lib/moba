@@ -24,8 +24,8 @@ importers:
         specifier: ^0.9.15
         version: 0.9.15(@types/three@0.187.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.187.0)(valtio@2.3.2)
       '@zylem/ui':
-        specifier: ^0.9.11
-        version: 0.9.11(solid-js@1.9.14)
+        specifier: ^0.9.12
+        version: 0.9.12(solid-js@1.9.14)
       http-proxy:
         specifier: ^1.18.1
         version: 1.18.1
@@ -739,8 +739,8 @@ packages:
     resolution: {integrity: sha512-8WVVSXmJGn4dTFCbJfAbqDpWDHX57nosWK3Vgev7GdXWhh2iBuQjZHTIxapG2Si23y53DV7/MZ7zZ6/m3kdcPg==}
     engines: {node: '>=20.10.0'}
 
-  '@zylem/ui@0.9.11':
-    resolution: {integrity: sha512-B9stZSfCguJLoK3UG4AOT9p4b2z9aSy3H4XEaU13B073od7/mNOlNlOPjxrhOeprRqmCL97xPEm4rDr1bqm3dA==}
+  '@zylem/ui@0.9.12':
+    resolution: {integrity: sha512-h5ip+/El+PZ4ePwnmmOVFBp1nLO8NalwEt/WuqTRzogkwoll8lffQclcDrNuEAJXG1mOZqx17EZ3WQ+lY4SfOQ==}
     engines: {node: '>=22.12.0', pnpm: '>=10.32.1'}
     peerDependencies:
       solid-js: ^1.9.9
@@ -2061,7 +2061,7 @@ snapshots:
 
   '@zylem/runtime@0.8.16': {}
 
-  '@zylem/ui@0.9.11(solid-js@1.9.14)':
+  '@zylem/ui@0.9.12(solid-js@1.9.14)':
     dependencies:
       '@kobalte/core': 0.13.14(solid-js@1.9.14)
       '@vanilla-extract/css': 1.21.1
