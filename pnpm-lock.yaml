@@ -21,8 +21,8 @@ importers:
         specifier: ^0.1.1
         version: 0.1.1
       '@zylem/game-lib':
-        specifier: ^0.12.1
-        version: 0.12.1(@types/three@0.187.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.187.0)(valtio@2.3.2)
+        specifier: ^0.12.15
+        version: 0.12.15(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)
       '@zylem/ui':
         specifier: ^0.9.12
         version: 0.9.12(solid-js@1.9.14)
@@ -39,8 +39,8 @@ importers:
         specifier: 2.6.1
         version: 2.6.1(solid-js@1.9.14)
       three:
-        specifier: ^0.187.0
-        version: 0.187.0
+        specifier: ^0.188.0
+        version: 0.188.0
       valtio:
         specifier: ^2.3.2
         version: 2.3.2
@@ -55,8 +55,8 @@ importers:
         specifier: ^22.10.0
         version: 22.20.0
       '@types/three':
-        specifier: 0.187.0
-        version: 0.187.0
+        specifier: 0.188.0
+        version: 0.188.0
       '@vanilla-extract/vite-plugin':
         specifier: ^5.2.4
         version: 5.2.4(@types/node@22.20.0)(esbuild@0.28.0)(vite@8.1.3(@types/node@22.20.0)(esbuild@0.28.0))
@@ -676,8 +676,8 @@ packages:
   '@types/stats.js@0.17.4':
     resolution: {integrity: sha512-jIBvWWShCvlBqBNIZt0KAshWpvSjhkwkEu4ZUcASoAvhmrgAUI2t1dXrjSL4xXVLB4FznPrIsX3nKXFl/Dt4vA==}
 
-  '@types/three@0.187.0':
-    resolution: {integrity: sha512-v+vKNarUtk4n2QRZ4+CN5ygMM0ARUjXjIQl0R/unMUfmStFeVqGbgqarbrpoGTXRZoulSH16ePrVJVxPJEbMUA==}
+  '@types/three@0.188.0':
+    resolution: {integrity: sha512-3X6QHg/isN1e9lCVKr2nrKGTSYQ20j2qRn1YMDOJi1RK2fIpGarD6X6T5+s+o4Tr7Dl6Y4GG6fLKzS70UQTJzw==}
 
   '@types/webxr@0.5.24':
     resolution: {integrity: sha512-h8fgEd/DpoS9CBrjEQXR+dIDraopAEfu4wYVNY2tEPwk60stPWhvZMf4Foo5FakuQ7HFZoa8WceaWFervK2Ovg==}
@@ -718,25 +718,25 @@ packages:
   '@zylem/assets@0.1.1':
     resolution: {integrity: sha512-ALiD4ritqUpH+RQzqPG0YdwTYyWz6/gUXxdQ5XDMqSiOmvKIsU7bVhDh7svRnOaIWtBxV3SrcyLp6uMQwcaEqA==}
 
-  '@zylem/behaviors@0.9.4':
-    resolution: {integrity: sha512-VdQsQ7rz/rP+FJsNmE5NxnbJfZlzrHquCK72p0CdNwl7DXXA29TNBFMFIG3HR8cgUKyJHNL1NTJzMAMUTvyncA==}
+  '@zylem/behaviors@0.9.12':
+    resolution: {integrity: sha512-NNAJv0WuIrcaklTsOFozGeCmaeNvvaYbnwS3XaFwN5+9Cq3i2y4fB0l4FXs9KkFHCEluaTR8mRAc9locqxIjBQ==}
     engines: {node: '>=22.12.0', pnpm: '>=10.32.1'}
     peerDependencies:
       three: ^0.187.0
 
-  '@zylem/bridge@0.10.0':
-    resolution: {integrity: sha512-sL8SILILE9R5U/e3MhEH+hOdWXPBj74Bm0ZSIHVNgk1Vrvj8W/+BNl/6pLCTjm8sxUuThINE8sXWIXcohZdzuA==}
+  '@zylem/bridge@0.10.4':
+    resolution: {integrity: sha512-ZqPoTzPUzp8yadPveHWZAuFqnQThnou7vxu0g0DVH2svzNSE7uRmXydQG612qdX3G78ch1HpGbm6VQ5i9y4GkQ==}
 
-  '@zylem/game-lib@0.12.1':
-    resolution: {integrity: sha512-anVOxpKBOvalrqe5OJVtbpKiVCjTlRCz/3BQCHiBW9NvsKHU88yHW4C02SVYPKed9eeyGBNuzKcknZ+Ha6KkOQ==}
+  '@zylem/game-lib@0.12.15':
+    resolution: {integrity: sha512-IieqgHUq+J2aEObrAdAHSSYfcv2XdoEB2Nti8nUjGuPbceCeV9ZihMJge4G5jToJaTyNdaeBmepOdAFCMvTYTA==}
     peerDependencies:
       howler: ^2.2.4
       nanoid: ^5.1.5
-      three: ^0.187.0
+      three: ^0.188.0
       valtio: ^2.1.7
 
-  '@zylem/runtime@0.9.0':
-    resolution: {integrity: sha512-TQyYesvs9GZFgZcly3nr8wbhDgaFhozOuLyZcJ3p7oZuGxQHDrLpHthW7Cm9VxGDEB/dqwWVesQsV8yewHm6Nw==}
+  '@zylem/runtime@0.9.4':
+    resolution: {integrity: sha512-FpuBYDfomF+wD8e7kVdPeVkKcjUFxz071W5w4m26qybSFVMVG1Fue0ILVjgAVskJCZvcNuoTNLFT4jJV5MDKPg==}
     engines: {node: '>=20.10.0'}
 
   '@zylem/ui@0.9.12':
@@ -1244,8 +1244,8 @@ packages:
     resolution: {integrity: sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==}
     engines: {node: '>= 0.8'}
 
-  three@0.187.0:
-    resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
+  three@0.188.0:
+    resolution: {integrity: sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==}
 
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
@@ -1531,9 +1531,9 @@ snapshots:
       '@floating-ui/dom': 1.8.0
       solid-js: 1.9.14
 
-  '@dgreenheck/three-pinata@2.0.1(three@0.187.0)':
+  '@dgreenheck/three-pinata@2.0.1(three@0.188.0)':
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   '@dimforge/rapier3d-compat@0.11.2': {}
 
@@ -1727,9 +1727,9 @@ snapshots:
       - supports-color
     optional: true
 
-  '@pmndrs/sky@0.6.0(three@0.187.0)':
+  '@pmndrs/sky@0.6.0(three@0.188.0)':
     dependencies:
-      three: 0.187.0
+      three: 0.188.0
 
   '@recast-navigation/core@0.44.0':
     dependencies:
@@ -1740,12 +1740,12 @@ snapshots:
       '@recast-navigation/core': 0.44.0
       '@recast-navigation/wasm': 0.44.0
 
-  '@recast-navigation/three@0.44.0(@types/three@0.187.0)(three@0.187.0)':
+  '@recast-navigation/three@0.44.0(@types/three@0.188.0)(three@0.188.0)':
     dependencies:
       '@recast-navigation/core': 0.44.0
       '@recast-navigation/generators': 0.44.0
-      '@types/three': 0.187.0
-      three: 0.187.0
+      '@types/three': 0.188.0
+      three: 0.188.0
 
   '@recast-navigation/wasm@0.44.0': {}
 
@@ -1907,7 +1907,7 @@ snapshots:
 
   '@types/stats.js@0.17.4': {}
 
-  '@types/three@0.187.0':
+  '@types/three@0.188.0':
     dependencies:
       '@dimforge/rapier3d-compat': 0.11.2
       '@tweenjs/tween.js': 23.1.3
@@ -2009,34 +2009,34 @@ snapshots:
       - tsx
       - yaml
 
-  '@webgpu/types@0.1.74':
-    optional: true
+  '@webgpu/types@0.1.74': {}
 
   '@zylem/assets@0.1.1': {}
 
-  '@zylem/behaviors@0.9.4(three@0.187.0)':
+  '@zylem/behaviors@0.9.12(three@0.188.0)':
     dependencies:
-      '@dgreenheck/three-pinata': 2.0.1(three@0.187.0)
-      '@zylem/runtime': 0.9.0
+      '@dgreenheck/three-pinata': 2.0.1(three@0.188.0)
+      '@zylem/runtime': 0.9.4
       comlink: 4.4.2
-      three: 0.187.0
+      three: 0.188.0
       typescript-fsm: 1.6.0
       valtio: 2.3.2
     transitivePeerDependencies:
       - '@types/react'
       - react
 
-  '@zylem/bridge@0.10.0': {}
+  '@zylem/bridge@0.10.4': {}
 
-  '@zylem/game-lib@0.12.1(@types/three@0.187.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.187.0)(valtio@2.3.2)':
+  '@zylem/game-lib@0.12.15(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)':
     dependencies:
-      '@dgreenheck/three-pinata': 2.0.1(three@0.187.0)
-      '@pmndrs/sky': 0.6.0(three@0.187.0)
-      '@recast-navigation/three': 0.44.0(@types/three@0.187.0)(three@0.187.0)
+      '@dgreenheck/three-pinata': 2.0.1(three@0.188.0)
+      '@pmndrs/sky': 0.6.0(three@0.188.0)
+      '@recast-navigation/three': 0.44.0(@types/three@0.188.0)(three@0.188.0)
       '@sinclair/typebox': 0.34.52
       '@types/howler': 2.2.13
-      '@zylem/behaviors': 0.9.4(three@0.187.0)
-      '@zylem/bridge': 0.10.0
+      '@webgpu/types': 0.1.74
+      '@zylem/behaviors': 0.9.12(three@0.188.0)
+      '@zylem/bridge': 0.10.4
       comlink: 4.4.2
       howler: 2.2.4
       idb-keyval: 6.3.0
@@ -2044,7 +2044,7 @@ snapshots:
       nanoid: 5.1.16
       recast-navigation: 0.44.0
       stats.js: 0.17.0
-      three: 0.187.0
+      three: 0.188.0
       tone: 15.5.73
       typescript-fsm: 1.6.0
       valtio: 2.3.2
@@ -2059,7 +2059,7 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@zylem/runtime@0.9.0': {}
+  '@zylem/runtime@0.9.4': {}
 
   '@zylem/ui@0.9.12(solid-js@1.9.14)':
     dependencies:
@@ -2504,7 +2504,7 @@ snapshots:
 
   statuses@2.0.2: {}
 
-  three@0.187.0: {}
+  three@0.188.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
